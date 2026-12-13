@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- The Gearspire game lives unmodified in src/game (imported from an upload); route / only mounts it client-side. Don't edit game files unless asked — user wanted it run as-is.
+- tsconfig has noUncheckedIndexedAccess and noPropertyAccessFromIndexSignature off so the game code typechecks unchanged.
